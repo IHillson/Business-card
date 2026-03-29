@@ -1,0 +1,33 @@
+.card {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0px auto;
+    text-align: center;
+    background-color: #ffb4a2;
+    border-bottom: 6px solid #2a9d8fff;
+    color: #264653ff;
+    border-radius: 3%;    
+}
+body {
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.avatar {
+    width: 150px;
+}
+.border-blue {
+    border: 1px dotted blue;
+}
+
+/*--charcoal-blue: #264653ff;
+--verdigris: #2a9d8fff;
+--tuscan-sun: #e9c46aff;
+--sandy-brown: #f4a261ff;
+--burnt-peach: #e76f51ff; */
+/*--peach-fuzz: #ffcdb2ff;
+--powder-blush: #ffb4a2ff;
+--cotton-candy: #e5989bff;
+--dusty-rose: #b5838dff;
+--dim-grey: #6d6875ff;*/
